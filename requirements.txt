@@ -1,0 +1,8 @@
+pandas>=2.2
+streamlit>=1.50
+openpyxl
+google-genai>=1.30
+pydantic>=2
+pypdf
+reportlab
+pytest
