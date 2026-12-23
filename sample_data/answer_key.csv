@@ -1,0 +1,211 @@
+books_id,gstr2b_id,expected,hard
+B0001,G0001,Matched,False
+B0002,G0002,Matched,False
+B0003,G0003,Matched,False
+B0004,G0004,Matched,False
+B0005,G0005,Invoice number mismatch,False
+B0006,G0006,Matched,False
+B0007,,Missing in GSTR-2B,False
+B0008,G0007,Matched,False
+B0009,G0008,Amount mismatch,False
+B0010,G0009,GSTIN mismatch,False
+B0011,G0010,GSTIN mismatch,True
+B0012,G0011,Matched,False
+B0013,G0012,Matched,False
+B0014,G0013,Matched,False
+B0015,G0014,GSTIN mismatch,False
+B0016,G0015,GSTIN mismatch,False
+B0017,G0016,Matched,False
+B0018,G0017,Matched,False
+B0019,G0018,Matched,False
+B0020,G0019,Matched,False
+B0021,G0020,Matched,False
+B0022,G0021,Matched,False
+B0023,G0022,Matched,False
+B0024,G0023,Invoice number mismatch,False
+B0025,G0024,Matched,False
+B0026,,Missing in GSTR-2B,False
+B0027,G0025,Matched,False
+B0028,G0026,Matched,False
+B0029,G0027,Matched,False
+B0030,G0028,Matched,False
+B0031,G0029,Invoice number mismatch,False
+B0032,G0030,Matched,False
+B0033,G0031,Matched,False
+B0034,G0032,Matched,False
+B0035,G0033,Matched,False
+B0036,G0034,GSTIN mismatch,False
+B0037,G0035,Matched,False
+B0038,G0036,Matched,False
+B0039,,Missing in GSTR-2B,False
+B0040,G0037,Matched,False
+B0041,G0038,Matched,False
+B0042,G0039,Matched,False
+B0043,G0040,Matched,False
+B0044,G0041,Matched,False
+B0045,G0042,Matched,False
+B0046,G0043,Matched,False
+B0047,G0044,Matched,False
+B0048,G0045,Matched,False
+B0049,G0046,GSTIN mismatch,False
+B0050,G0047,Matched,False
+B0051,G0048,Matched,False
+B0052,G0049,Matched,False
+B0053,G0050,Matched,False
+B0054,,Missing in GSTR-2B,False
+B0055,G0051,Matched,False
+B0056,,Missing in GSTR-2B,False
+B0057,G0052,Matched,False
+B0058,G0053,Matched,False
+B0059,G0054,Matched,False
+B0060,G0055,Matched,False
+,G0056,Missing in books,False
+B0061,G0057,Matched,False
+B0062,G0058,Matched,False
+B0063,G0059,Matched,False
+B0064,G0060,Matched,False
+B0065,G0061,Matched,False
+B0066,G0062,Matched,False
+B0067,G0063,Matched,False
+B0068,G0064,Matched,False
+B0069,G0065,Amount mismatch,False
+B0070,G0066,Matched,False
+B0071,G0067,Matched,False
+B0072,G0068,Matched,False
+B0073,G0069,Invoice number mismatch,False
+B0074,G0070,Matched,False
+B0075,G0071,Matched,False
+B0076,G0072,Matched,False
+B0077,G0073,Matched,False
+B0078,G0074,Matched,False
+,G0075,Missing in books,False
+B0079,G0076,Matched,False
+B0080,G0077,Matched,False
+B0081,G0078,Matched,False
+B0082,G0079,Matched,False
+B0083,G0080,Invoice number mismatch,False
+B0084,G0081,Matched,False
+B0085,G0082,GSTIN mismatch,True
+B0086,G0083,Matched,False
+B0087,G0084,Matched,False
+B0088,G0085,Matched,False
+B0089,G0086,Matched,False
+B0090,G0087,Matched,False
+B0091,G0088,Matched,False
+B0092,G0089,Amount mismatch,False
+,G0090,Missing in books,False
+B0093,G0091,Matched,False
+B0094,G0092,Matched,False
+B0095,G0093,Matched,False
+B0096,G0094,Matched,False
+B0097,G0095,Matched,False
+B0098,G0096,Matched,False
+B0099,G0097,Matched,False
+B0100,G0098,Amount mismatch,False
+B0101,G0099,Amount mismatch,False
+B0102,G0100,Amount mismatch,False
+B0103,G0101,Matched,False
+B0104,G0102,Amount mismatch,False
+B0105,G0103,Matched,False
+B0106,,Duplicate in books,False
+B0107,G0104,Matched,False
+B0108,,Missing in GSTR-2B,False
+B0109,G0105,Matched,False
+B0110,G0106,Matched,False
+B0111,G0107,Matched,False
+B0112,G0108,Matched,False
+B0113,G0109,Matched,False
+,G0110,Missing in books,False
+B0114,G0111,Matched,False
+B0115,G0112,Matched,False
+B0116,G0113,Matched,False
+B0117,G0114,Matched,False
+B0118,G0115,Matched,False
+B0119,G0116,Matched,False
+B0120,G0117,Matched,False
+B0121,G0118,Matched,False
+B0122,G0119,Matched,False
+B0123,,Duplicate in books,False
+B0124,G0120,Amount mismatch,False
+B0125,G0121,Matched,False
+B0126,G0122,Matched,False
+B0127,G0123,Matched,False
+B0128,G0124,Matched,False
+B0129,G0125,Matched,False
+B0130,G0126,GSTIN mismatch,False
+B0131,G0127,Matched,False
+B0132,G0128,Matched,False
+B0133,G0129,Matched,False
+B0134,G0130,Matched,False
+B0135,G0131,Matched,False
+B0136,G0132,Matched,False
+B0137,G0133,Matched,False
+B0138,G0134,Invoice number mismatch,False
+B0139,G0135,Matched,False
+B0140,G0136,Matched,False
+B0141,G0137,Amount mismatch,False
+B0142,G0138,Matched,False
+B0143,G0139,Matched,False
+B0144,,Missing in GSTR-2B,False
+B0145,G0140,Matched,False
+B0146,G0141,Matched,False
+B0147,,Duplicate in books,False
+B0148,G0142,Invoice number mismatch,False
+B0149,G0143,Matched,False
+B0150,G0144,Matched,False
+B0151,G0145,Matched,False
+B0152,G0146,Matched,False
+B0153,G0147,Matched,False
+B0154,G0148,Matched,False
+B0155,G0149,Amount mismatch,False
+B0156,G0150,Matched,False
+B0157,G0151,Matched,False
+,G0152,Missing in books,False
+B0158,G0153,Amount mismatch,False
+B0159,G0154,Matched,False
+B0160,G0155,Matched,False
+B0161,G0156,Amount mismatch,False
+B0162,G0157,Matched,False
+B0163,G0158,Matched,False
+B0164,G0159,Matched,False
+B0165,G0160,Matched,False
+B0166,G0161,Matched,False
+B0167,G0162,Matched,False
+B0168,,Missing in GSTR-2B,False
+B0169,G0163,Matched,False
+B0170,G0164,Matched,False
+B0171,G0165,Matched,False
+B0172,,Duplicate in books,False
+B0173,G0166,GSTIN mismatch,True
+B0174,G0167,Matched,False
+B0175,G0168,Matched,False
+B0176,,Missing in GSTR-2B,False
+B0177,G0169,Matched,False
+B0178,G0170,Matched,False
+B0179,G0171,Matched,False
+B0180,G0172,Matched,False
+B0181,G0173,Matched,False
+B0182,G0174,Matched,False
+B0183,G0175,Matched,False
+B0184,G0176,GSTIN mismatch,False
+B0185,G0177,Matched,False
+B0186,G0178,Matched,False
+B0187,G0179,GSTIN mismatch,False
+,G0180,Missing in books,False
+B0188,G0181,GSTIN mismatch,True
+B0189,,Missing in GSTR-2B,False
+B0190,G0182,Matched,False
+B0191,G0183,Matched,False
+B0192,G0184,Matched,False
+B0193,G0185,Matched,False
+B0194,G0186,Matched,False
+B0195,G0187,Matched,False
+B0196,G0188,Matched,False
+B0197,G0189,Matched,False
+B0198,G0190,Matched,False
+B0199,G0191,Matched,False
+B0200,,Duplicate in books,False
+B0201,G0192,Matched,False
+B0202,,Duplicate in books,False
+B0203,G0193,Matched,False
+B0204,G0194,Invoice number mismatch,False
